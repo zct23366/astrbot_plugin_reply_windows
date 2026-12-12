@@ -1,0 +1,10 @@
+name: astrbot_plugin_reply_windows
+display_name: 连发合并与短时补答窗口
+author: Codex
+version: "1.0.4"
+desc: 适配 OneBot v11 QQ 群/私聊，无需额外服务，唤醒后合并连发再判答、回复后短时补句并抑制重复回复。
+repo: https://github.com/zct23366/astrbot_plugin_reply_windows
+category: ai_context
+astrbot_version: ">=4.30,<5"
+support_platforms:
+  - aiocqhttp

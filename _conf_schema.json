@@ -1,0 +1,17 @@
+{
+  "collect_seconds": {
+    "description": "主动触发后的消息合并窗口（秒，0 关闭）",
+    "type": "float",
+    "default": 10
+  },
+  "followup_seconds": {
+    "description": "模型回复后的观察窗口（秒，0 关闭）",
+    "type": "float",
+    "default": 8
+  },
+  "followup_threshold": {
+    "description": "窗口内消息条数超过该值才让模型判断",
+    "type": "int",
+    "default": 2
+  }
+}
